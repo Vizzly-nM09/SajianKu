@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Palet Rempah & Daun Pandan (Light) -->
+    <color name="colorPrimary">#1B4D3E</color>
+    <color name="colorPrimaryDark">#12352B</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorAccent">#B84A27</color>
+    <color name="colorOnAccent">#FFFFFF</color>
+    <color name="colorSecondaryContainer">#E6F0EC</color>
+    <color name="colorOnSecondaryContainer">#1B4D3E</color>
+    <color name="colorChipSelectedBg">#1B4D3E</color>
+    <color name="colorChipSelectedText">#FFFFFF</color>
+    <color name="colorBackground">#FAF7F2</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorTextPrimary">#1F1D1A</color>
+    <color name="colorTextSecondary">#5C554E</color>
+    <color name="colorOutline">#7A726A</color>
+    <color name="colorDivider">#E4DDD3</color>
+    <color name="colorBookmarkScrim">#CC121715</color>
+    <color name="colorBookmarkActiveIcon">#F08C69</color>
+    <color name="colorBookmarkInactiveIcon">#FFFFFF</color>
+</resources>

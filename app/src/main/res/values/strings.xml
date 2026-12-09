@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SajianKu</string>
+    <string name="app_subtitle">Koleksi Resep Komunitas</string>
+
+    <!-- Pencarian & Filter -->
+    <string name="search_hint">Cari makanan, bahan, atau kreator...</string>
+    <string name="chip_all">Semua</string>
+    <string name="chip_saved">Disimpan</string>
+    <string name="chip_nusantara">Nusantara</string>
+    <string name="chip_breakfast">Sarapan</string>
+    <string name="chip_international">Internasional</string>
+    <string name="recipe_count_format">%1$d resep ditampilkan</string>
+
+    <!-- Empty State -->
+    <string name="empty_search_title">Resep tidak ditemukan</string>
+    <string name="empty_search_subtitle">Tidak ada hidangan yang cocok dengan kata kunci atau filter aktif.</string>
+    <string name="btn_reset_search">Reset Pencarian</string>
+    <string name="empty_saved_title">Belum ada resep disimpan</string>
+    <string name="empty_saved_subtitle">Ketuk ikon simpan pada kartu resep favoritmu agar mudah dibuka kembali.</string>
+    <string name="btn_explore_all">Lihat Semua Resep</string>
+
+    <!-- Detail Resep -->
+    <string name="detail_toolbar_title">Detail Resep</string>
+    <string name="zoom_hint">Cubit foto untuk memperbesar, ketuk 2x untuk ukuran semula</string>
+    <string name="btn_reset_zoom">Reset Zoom</string>
+    <string name="section_ingredients">Bahan-Bahan</string>
+    <string name="section_steps">Langkah Memasak</string>
+    <string name="author_prefix">Oleh %1$s</string>
+    <string name="error_recipe_missing">Data resep tidak ditemukan.</string>
+
+    <!-- Bookmark & Share -->
+    <string name="toast_saved">Disimpan ke koleksi favorit</string>
+    <string name="toast_unsaved">Dihapus dari koleksi favorit</string>
+    <string name="share_chooser_title">Bagikan resep melalui</string>
+    <string name="share_recipe_template">%1$s (%2$s, %3$s)\nKreator: %4$s\n\n%5$s\n\nBahan-Bahan:\n%6$s\n\nLangkah Memasak:\n%7$s\n\nDibagikan dari SajianKu</string>
+
+    <!-- Aksesibilitas / Content Description -->
+    <string name="cd_search_icon">Ikon pencarian</string>
+    <string name="cd_clear_search">Hapus kata kunci pencarian</string>
+    <string name="cd_toggle_dark_mode">Aktifkan mode gelap</string>
+    <string name="cd_toggle_light_mode">Aktifkan mode terang</string>
+    <string name="cd_empty_plate">Ilustrasi piring kosong</string>
+    <string name="cd_author_icon">Ikon kreator resep</string>
+    <string name="cd_recipe_photo_format">Foto hidangan %1$s</string>
+    <string name="cd_bookmark_save">Simpan resep ke favorit</string>
+    <string name="cd_bookmark_remove">Hapus resep dari favorit</string>
+    <string name="cd_navigate_back">Kembali ke daftar resep</string>
+    <string name="cd_share_recipe">Bagikan resep</string>
+    <string name="cd_time_icon">Ikon estimasi waktu masak</string>
+</resources>
